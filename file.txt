@@ -1,1 +1,2 @@
-Hello Git
+Hello Git this is first commit
+Feature code
